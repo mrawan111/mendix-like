@@ -1,1 +1,20 @@
-/* You can add global styles to this file, and also import other style files */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small helpers */
+.container-max { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+.section-y { @apply py-14 sm:py-20; }
+.h1-hero { @apply text-4xl sm:text-5xl font-extrabold tracking-tight; }
+.p-lead { @apply text-lg sm:text-xl text-gray-600; }
+.btn-primary { @apply inline-flex items-center gap-2 rounded-xl px-5 py-3 font-semibold bg-brand-600 text-white hover:bg-brand-700 transition; }
+.btn-ghost { @apply inline-flex items-center gap-2 rounded-xl px-5 py-3 font-semibold border border-gray-300 hover:bg-gray-50; }
+
+/* Background image for the whole website */
+body {
+  background-image: url('/Assets/beautiful-space-background-vector.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
